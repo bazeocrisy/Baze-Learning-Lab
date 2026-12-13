@@ -33,6 +33,8 @@
 .app-card.theme-word-workshop{--card-bg:#f7efda;--card-edge:#eadfb8;--accent:#856026}
 .app-card.theme-mathbook{--card-bg:#e4f2f2;--card-edge:#c9e3e1;--accent:#287373}
 .app-card.theme-strong-family-press{--card-bg:#e6edf8;--card-edge:#cbd8ee;--accent:#2f4f86}
+.app-card.theme-my-daily-compass{--card-bg:#efe8f5;--card-edge:#ddd0ea;--accent:#35204f}
+.app-card.theme-my-daily-compass .app-icon{color:#9a7432}
 .app-card.theme-veteranpay{--card-bg:#e7ecf4;--card-edge:#c7d2e3;--accent:#12365a}
 .app-card.theme-veteranpay .app-icon{color:#b22234}
 .app-card.theme-study-scoop{--card-bg:#ffe9e0;--card-edge:#f6d1c2;--accent:#a2462a}
