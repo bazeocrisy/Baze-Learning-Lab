@@ -81,3 +81,6 @@ footer{padding:25px 0}
 @media(max-width:650px){.contact-section{padding:35px 0}}
 @media(prefers-reduced-motion:reduce){.contact-link{transition:none}}
 @media(max-width:650px){.site-header nav[aria-label="Main navigation"]{display:none}} /* keep the desktop nav hidden on phones (the rule above overrode the earlier mobile hide) */
+
+.app-card.theme-endpoint-engineering-academy{--card-bg:#e5edf9;--card-edge:#c5d6ef;--accent:#194878}
+.app-card.theme-endpoint-engineering-academy .app-icon{font-family:monospace;font-size:29px}
