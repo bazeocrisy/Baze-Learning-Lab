@@ -116,3 +116,15 @@
 @media (max-width:400px){.wrap{padding-left:16px;padding-right:16px}}
 @media print{.site-header,.align-filters,footer{display:none}.align-table tr[hidden]{display:table-row}.strand{break-inside:auto}}
 .tfoot-sub{display:block;font-weight:600;font-size:.8rem;color:var(--muted)}
+
+/* Preserve focus outlines and narrow-screen table usability. */
+.align-filters select{border-color:#73877c;max-width:100%;min-width:0}
+.align-table .code{white-space:normal;overflow-wrap:anywhere}
+.count-table{overflow:visible}
+.count-wrap{max-width:100%}
+.status-filter{min-width:0;max-width:100%}
+@media(max-width:400px){
+.count-table th,.count-table td{padding:8px 4px;font-size:.8rem;overflow-wrap:anywhere}
+.count-table thead th{font-size:.66rem}
+.key>span{min-width:0;flex-wrap:wrap}
+}
