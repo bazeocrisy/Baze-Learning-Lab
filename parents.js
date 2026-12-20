@@ -3,6 +3,7 @@
 (function () {
   var menu = document.getElementById('menuToggle'), mobile = document.getElementById('mobileNav');
   if (menu && mobile) {
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!mobile.hidden){mobile.hidden=true;menu.setAttribute('aria-expanded','false');menu.focus();}});
     menu.addEventListener('click', function () {
       var isOpen = menu.getAttribute('aria-expanded') === 'true';
       menu.setAttribute('aria-expanded', String(!isOpen));
